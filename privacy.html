@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Flock Surveillance — Privacy Policy</title>
-  <meta name="description" content="Privacy policy for Flock Surveillance. Data Not Collected. Location stays on device." />
+  <meta name="description" content="Privacy policy for Flock Surveillance. App Store privacy label: Coarse Location. Your precise location stays on your phone." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -12,7 +12,7 @@
     <header>
       <p class="muted">Flock Surveillance</p>
       <h1>Privacy Policy</h1>
-      <p class="muted">Last updated: September 14, 2026</p>
+      <p class="muted">Last updated: December 23, 2026</p>
       <nav>
         <a href="./">Support</a>
         <a href="./privacy.html">Privacy</a>
@@ -20,7 +20,7 @@
     </header>
 
     <section class="card">
-      <p><strong>Summary:</strong> Flock Surveillance does not collect personal data on developer servers. Apple’s nutrition label for this app is intended as <strong>Data Not Collected</strong>. Location and camera use stay on your device for the features you turn on.</p>
+      <p><strong>Summary:</strong> Flock Surveillance does not collect personal data on developer servers. The App Store privacy label is <strong>Coarse Location</strong>, used for App Functionality, not linked to you, and not used for tracking. Your precise location stays on your phone. To load pins, the app asks public OpenStreetMap servers for a rough area of about 10 km around you, never your exact spot. Camera use for AR stays on your device.</p>
     </section>
 
     <section>
@@ -36,7 +36,7 @@
 
     <section>
       <h2>Location</h2>
-      <p>If you grant location permission, the app uses it on-device to show nearby mapped pins, Drive Mode / Live Activity, route comparison, and optional pin-zone alerts. Location is not sent to the developer.</p>
+      <p>If you grant location permission, the app uses it on-device to show nearby mapped pins, Drive Mode / Live Activity, route comparison, and optional pin-zone alerts. Your precise location is not sent to the developer. It is also not sent to OpenStreetMap: pin requests use only a rough area, as described below.</p>
     </section>
 
     <section>
@@ -47,7 +47,8 @@
     <section>
       <h2>Map and related network requests</h2>
       <ul>
-        <li><strong>OpenStreetMap / Overpass:</strong> map pin queries for community-tagged ALPR nodes (no user account IDs from us).</li>
+        <li><strong>OpenStreetMap / Overpass:</strong> to load mapped pins, the app asks public OpenStreetMap Overpass servers for a rough map area. The area is snapped to a fixed grid of about 0.1° (roughly 10 km), so it is never centered on your exact spot, and it can be larger when the map is zoomed out or a route is checked. These are third-party servers run by OpenStreetMap and its mirrors, and their own privacy policies apply. No user account IDs are sent from us.</li>
+        <li><strong>Optional community notes:</strong> only if you choose to report a mapped pin or a possible unmapped one, the app sends the map spot you picked and your note text to OpenStreetMap as a public OSM note.</li>
         <li><strong>Optional traffic stills:</strong> only if you open a Sensor Atlas detail that loads a public traveler still from allowlisted WisDOT hosts — not ALPR/Flock live feeds; not recorded by the app.</li>
       </ul>
     </section>
